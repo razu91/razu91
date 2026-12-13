@@ -28,7 +28,7 @@ My goal is to build software that is not only functional and scalable but also d
 
 ## 🚀 Things I've built
 
-### [Laravel Hook](https://github.com/razu91/Laravel-Hook)
+### [Laravel Hook](https://github.com/razu91/laravel-hooks)
 A Laravel extension inspired by WordPress Hooks, providing an event-driven hook system for building modular monolith applications with loosely coupled modules.
 
 **Skills:** PHP, Laravel, Event-Driven Design, Modular Monolith Architecture, Software Design Patterns.
@@ -38,12 +38,12 @@ A multi-tenant AI-powered knowledge-base chatbot that enables organizations to i
 
 **Skills:** Laravel, PHP, AI Integration, RAG, PostgreSQL, pgvector, Vector Search, Docker.
 
-### [Event-Driven Order Platform](https://github.com/razu91/order-platform)
+### [Event-Driven Order Platform](https://github.com/razu91/event-driven-order-platform)
 A microservices-based order processing platform demonstrating asynchronous communication and event-driven workflows for managing orders, inventory, and notifications.
 
 **Skills:** Node.js, TypeScript, Express.js, Microservices Architecture, RabbitMQ, PostgreSQL, Docker, Automated Testing.
 
-### [DiffPilot](https://github.com/razu91/DiffPilot)
+### [DiffPilot](https://github.com/razu91/diffpilot)
 An AI-powered local code review tool that analyzes Git changes and provides structured feedback to help developers identify bugs, security concerns, code quality issues, and improvement opportunities before merging.
 
 **Skills:** Next.js, React, TypeScript, Node.js, Express.js, PostgreSQL, Git Integration, AI Integration.
