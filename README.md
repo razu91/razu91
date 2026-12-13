@@ -28,30 +28,20 @@ My goal is to build software that is not only functional and scalable but also d
 
 ## 🚀 Things I've built
 
-### [Laravel Hook](https://github.com/razu91/laravel-hooks)
-A Laravel extension inspired by WordPress Hooks, providing an event-driven hook system for building modular monolith applications with loosely coupled modules.
+- **[Laravel Hook](https://github.com/razu91/laravel-hooks)** - A Laravel extension inspired by WordPress Hooks, providing an event-driven hook system for building modular monolith applications with loosely coupled modules.
+<br/>`PHP` `Laravel` `Event-Driven Design` `Modular Monolith Architecture` `Software Design Patterns.`
 
-**Skills:** PHP, Laravel, Event-Driven Design, Modular Monolith Architecture, Software Design Patterns.
+- **[RAG Chatbot](https://github.com/razu91/rag-chatbot)** - A multi-tenant AI-powered knowledge-base chatbot that enables organizations to interact with their documents and receive context-aware answers using Retrieval-Augmented Generation (RAG).
+<br/>`Laravel` `PHP` `AI Integration` `RAG` `PostgreSQL` `pgvector` `Vector Search` `Docker`
 
-### [RAG Chatbot](https://github.com/razu91/rag-chatbot)
-A multi-tenant AI-powered knowledge-base chatbot that enables organizations to interact with their documents and receive context-aware answers using Retrieval-Augmented Generation (RAG).
+- **[Event-Driven Order Platform](https://github.com/razu91/event-driven-order-platform)** - A microservices-based order processing platform demonstrating asynchronous communication and event-driven workflows for managing orders, inventory, and notifications.
+<br/>`Node.js` `TypeScript` `Express.js` `Microservices Architecture` `RabbitMQ` `PostgreSQL` `Docker` `Automated Testing`
 
-**Skills:** Laravel, PHP, AI Integration, RAG, PostgreSQL, pgvector, Vector Search, Docker.
+- **[DiffPilot](https://github.com/razu91/diffpilot)** - An AI-powered local code review tool that analyzes Git changes and provides structured feedback to help developers identify bugs, security concerns, code quality issues, and improvement opportunities before merging.
+<br/>`Next.js` `React` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Git Integration` `AI Integration`
 
-### [Event-Driven Order Platform](https://github.com/razu91/event-driven-order-platform)
-A microservices-based order processing platform demonstrating asynchronous communication and event-driven workflows for managing orders, inventory, and notifications.
-
-**Skills:** Node.js, TypeScript, Express.js, Microservices Architecture, RabbitMQ, PostgreSQL, Docker, Automated Testing.
-
-### [DiffPilot](https://github.com/razu91/diffpilot)
-An AI-powered local code review tool that analyzes Git changes and provides structured feedback to help developers identify bugs, security concerns, code quality issues, and improvement opportunities before merging.
-
-**Skills:** Next.js, React, TypeScript, Node.js, Express.js, PostgreSQL, Git Integration, AI Integration.
-
-### [TaskFlow](https://github.com/razu91/taskflow)
-A real-time task management application that helps users organize work, track progress, and collaborate through live updates.
-
-**Skills:** React, JavaScript, WebSockets, Real-Time Communication, PWA, Docker.
+- **[TaskFlow](https://github.com/razu91/taskflow)** - A real-time task management application that helps users organize work, track progress, and collaborate through live updates.
+<br/>`React` `JavaScript` `WebSockets` `Real-Time Communication` `PWA` `Docker`
 
 ## 🛠️ Technical Skills
 
