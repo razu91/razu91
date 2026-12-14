@@ -16,12 +16,15 @@
 
 ---
 
-I build and maintain end-to-end software solutions — from designing user interfaces and developing scalable backend systems to managing infrastructure, automating deployments, and monitoring production environments.
+I build and maintain end-to-end software solutions — from designing intuitive user interfaces and developing scalable backend systems to provisioning and managing cloud infrastructure, deploying applications, automating CI/CD pipelines, and monitoring production environments.
+
+I also develop AI-powered applications and intelligent business automation solutions, integrating LLMs, AI agents, and automation workflows to transform business processes — including CRM intelligence, marketing campaign automation, customer behavior analysis, and data-driven decision-making.
 
 **Core Focus Areas**
-- **Frontend Engineering:** Responsive UI, modern frontend architectures, state management, and user experience.
-- **Backend Engineering:** REST APIs, system architecture, database design, authentication, caching, queues, and distributed systems.
-- **DevOps & Infrastructure:** Linux, Docker, CI/CD, AWS, Nginx, infrastructure automation, and Kubernetes.
+- **Frontend Engineering:** Responsive UI development, modern frontend architectures, state management, reusable components, and user experience optimization.
+- **Backend Engineering:** RESTful APIs, system architecture, database design, authentication, caching, message queues, asynchronous processing, and distributed systems.
+- **AI Engineering & Automation:** AI-powered application development, LLM integration, RAG, AI agents, workflows, business automation, and AI-driven analytics.
+- **Cloud Infrastructure & DevOps:** AWS, Linux, Docker, Kubernetes, Terraform, CI/CD pipelines, Nginx, and infrastructure automation.
 - **Production Operations:** Application deployment, monitoring, centralized logging, troubleshooting, performance optimization, and reliability.
 
 My goal is to build software that is not only functional and scalable but also deployable, maintainable, observable, and production-ready.
@@ -47,15 +50,19 @@ My goal is to build software that is not only functional and scalable but also d
 
 | Category | Technologies & Skills |
 |---|---|
-| **Backend** | PHP, Laravel, Wordpress Plugin, Node.js, Express.js, REST APIs, GraphQL |
-| **Frontend** | JavaScript, TypeScript, Vue.js, React.js, Next.js, Nuxt.js |
-| **AI & Automation** | LLM Integration, Retrieval-Augmented Generation (RAG), Vector Search, N8N, Zapier, AI-powered Applications |
+| **Backend Engineering** | PHP, Laravel, Node.js, Express.js, WordPress Plugin Development, RESTful APIs, GraphQL |
+| **Frontend Engineering** | JavaScript, TypeScript, Vue.js, React.js, Next.js, Nuxt.js, HTML5, CSS3 |
+| **AI Engineering** | LLM Integration, Retrieval-Augmented Generation (RAG), Vector Search, Embeddings, AI Agents, AI-Powered Applications |
+| **Workflow Automation** | n8n, AI-Driven Workflows, Business Process Automation |
 | **Databases & Caching** | MySQL, PostgreSQL, MongoDB, Redis, pgvector |
-| **Messaging & Real-Time** | RabbitMQ, WebSockets, Laravel Reverb, Pusher |
-| **Architecture & Design** | System Design, Modular Monolith, Microservices, Distributed Systems, API Gateway, Design Patterns |
-| **DevOps & Cloud** | Linux, Docker, Kubernetes, Helm, Jenkins, Ansible, Nginx, CI/CD, AWS, DigitalOcean |
-| **Payments** | Stripe · PayPal · bKash · Nagad · Paystack · SSL Commerz · Razorpay · CoinPayments . Mollie |
-| **Testing & Quality** | PHPUnit, Automated Testing, API Testing, Test-Driven Development (TDD) |
+| **Messaging & Real-Time Systems** | RabbitMQ, WebSockets, Laravel Reverb, Pusher, Message Queues, Event-Driven Communication |
+| **Software Architecture & Design** | System Design, Modular Monolith, Microservices, Distributed Systems, API Gateway, Repository Pattern, Design Patterns |
+| **DevOps & Containerization** | Linux, Docker, Docker Compose, Kubernetes, terraform, Helm, Jenkins, Ansible, CI/CD, Nginx |
+| **Cloud Infrastructure** | AWS (EC2, S3, IAM, VPC, RDS, CloudWatch, Route 53), DigitalOcean, Cloud Deployment, Infrastructure Management |
+| **Monitoring & Observability** | Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana), AWS CloudWatch, Application Logging, Centralized Logging |
+| **Payment Gateway Integration** | Stripe, PayPal, bKash, Nagad, Paystack, SSLCommerz, Razorpay, CoinPayments, Mollie |
+| **Testing & Quality Assurance** | PHPUnit, Unit Testing, Feature Testing, API Testing, Integration Testing, Automated Testing, Test-Driven Development (TDD) |
+| **Development Tools** | Git, GitHub, Composer, npm, Postman, VS Code, Swagger / OpenAPI, Bash |
 
 > "Building end-to-end software solutions with a focus on maintainable architecture, scalable backend systems, modern frontend development, cloud infrastructure, automated deployment, and production reliability."
 
