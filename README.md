@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  PHP &nbsp;·&nbsp; Laravel &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Express.js &nbsp;·&nbsp; Wordpress &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Javascript &nbsp;·&nbsp; React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; SQL & NoSQL &nbsp;·&nbsp; DevOps & Cloud &nbsp;·&nbsp; AI Automation &nbsp;·&nbsp; RAG &nbsp;·&nbsp; MCP 
+  PHP &nbsp;·&nbsp; Laravel &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Express.js &nbsp;·&nbsp; Wordpress &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Javascript &nbsp;·&nbsp; React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; SQL & NoSQL &nbsp;·&nbsp; DevOps &nbsp;·&nbsp; AWS &nbsp;·&nbsp; AI Automation &nbsp;·&nbsp; RAG &nbsp;·&nbsp; MCP 
 </p>
 
 <p align="center">
